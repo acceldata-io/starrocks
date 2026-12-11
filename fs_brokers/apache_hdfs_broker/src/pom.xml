@@ -40,9 +40,9 @@ under the License.
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.source>1.8</maven.compiler.source>
         <maven.compiler.target>1.8</maven.compiler.target>
-        <hadoop.version>3.4.3</hadoop.version>
+        <hadoop.version>3.3.6.3.3.6.7-1009</hadoop.version>
         <guava.version>32.0.1-jre</guava.version>
-        <zookeeper.version>3.9.6</zookeeper.version>
+        <zookeeper.version>3.8.4.3.3.6.7-1009</zookeeper.version>
         <protobuf.version>3.25.5</protobuf.version>
         <thrift.version>0.24.0</thrift.version>
         <tomcat.version>9.0.121</tomcat.version>
@@ -106,6 +106,14 @@ under the License.
                 <repository>
                     <id>cloudera</id>
                     <url>https://repository.cloudera.com/artifactory/cloudera-repos/</url>
+                </repository>
+                <repository>
+                    <id>odp-staging-release</id>
+                    <name>ODP staging releases</name>
+                    <url>https://repo1.acceldata.dev/repository/odp-staging-release/</url>
+                    <snapshots>
+                        <enabled>false</enabled>
+                    </snapshots>
                 </repository>
             </repositories>
         </profile>

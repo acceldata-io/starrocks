@@ -34,8 +34,10 @@
         <compiler-plugin.version>3.13.0</compiler-plugin.version>
         <java-extensions.home>${basedir}</java-extensions.home>
         <aws-v2-sdk.version>2.42.1</aws-v2-sdk.version>
-        <hadoop.version>3.4.3</hadoop.version>
-        <zookeeper.version>3.8.7</zookeeper.version>
+        <odp.release.version>3.3.6.7-1009</odp.release.version>
+        <odp.hive.version>4.1.0.${odp.release.version}</odp.hive.version>
+        <hadoop.version>3.3.6.${odp.release.version}</hadoop.version>
+        <zookeeper.version>3.8.4.${odp.release.version}</zookeeper.version>
         <iceberg.version>1.11.0</iceberg.version>
         <log4j2.version>2.23.1</log4j2.version>
         <junit.version>5.10.3</junit.version>
@@ -127,6 +129,14 @@
                 <repository>
                     <id>kunpeng</id>
                     <url>https://mirror.iscas.ac.cn/kunpeng/maven/</url>
+                </repository>
+                <repository>
+                    <id>odp-staging-release</id>
+                    <name>ODP staging releases</name>
+                    <url>https://repo1.acceldata.dev/repository/odp-staging-release/</url>
+                    <snapshots>
+                        <enabled>false</enabled>
+                    </snapshots>
                 </repository>
             </repositories>
 
