@@ -54,7 +54,7 @@ under the License.
         <jackson.version>2.21.7</jackson.version>
         <!-- jackson-annotations doesn't have 2.21.7 version released -->
         <jackson-annotations.version>2.21</jackson-annotations.version>
-        <odp.release.version>3.3.6.7-SNAPSHOT</odp.release.version>
+        <odp.release.version>3.3.6.7-1009</odp.release.version>
         <odp.hive.version>4.1.0.${odp.release.version}</odp.hive.version>
         <spark.version>3.5.5.${odp.release.version}</spark.version>
         <parquet.version>1.18.1</parquet.version>
