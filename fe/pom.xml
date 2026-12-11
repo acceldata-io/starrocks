@@ -58,7 +58,7 @@ under the License.
         <odp.hive.version>4.1.0.${odp.release.version}</odp.hive.version>
         <spark.version>3.5.5.${odp.release.version}</spark.version>
         <parquet.version>1.18.1</parquet.version>
-        <ranger.version>2.5.0.${odp.release.version}</ranger.version>
+        <ranger.version>2.9.0</ranger.version>
         <zookeeper.version>3.8.4.${odp.release.version}</zookeeper.version>
         <orc.version>1.9.1</orc.version>
         <hadoop.version>3.3.6.${odp.release.version}</hadoop.version>
