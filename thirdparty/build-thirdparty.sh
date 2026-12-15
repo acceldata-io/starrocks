@@ -1052,6 +1052,7 @@ build_arrow() {
     -DARROW_RUNTIME_SIMD_LEVEL=$arrow_runtime_simd_level \
     -DCMAKE_INSTALL_PREFIX=$TP_INSTALL_DIR \
     -DCMAKE_INSTALL_LIBDIR=lib64 \
+    -DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=ON \
     -DARROW_GFLAGS_USE_SHARED=OFF \
     -DJEMALLOC_HOME=$TP_INSTALL_DIR/jemalloc \
     -Dzstd_SOURCE=BUNDLED \
@@ -2073,6 +2074,7 @@ build_paimon_cpp() {
     # protobuf required for rocky9
     ${CMAKE_CMD} .. -G "${CMAKE_GENERATOR}" \
         -DCMAKE_BUILD_TYPE=Release \
+        -DPAIMON_CXXFLAGS="-Wno-error=maybe-uninitialized -Wno-error=uninitialized" \
         -DCMAKE_INSTALL_PREFIX=$TP_INSTALL_DIR/paimon-cpp \
         -DCMAKE_INSTALL_LIBDIR=lib \
         '-DCMAKE_INSTALL_RPATH=$ORIGIN' \
